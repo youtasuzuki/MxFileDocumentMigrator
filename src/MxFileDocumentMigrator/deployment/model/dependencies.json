@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "2.2",
+  "appName": "MxFileDocumentMigrator",
+  "published": [
+    {
+      "name": "FileDocumentMigration",
+      "version": "1.0.0",
+      "path": "rest/filedocumentmigration/v1",
+      "serviceType": "REST",
+      "contracts": [
+        {
+          "type": "OpenAPI 3.0",
+          "value": "{\"openapi\":\"3.0.4\",\"info\":{\"title\":\"FileDocumentMigration\",\"version\":\"1.0.0\"},\"servers\":[{\"url\":\"{applicationRootUrl}rest/filedocumentmigration/v1\"}],\"paths\":{\"/batch\":{\"put\":{\"tags\":[\"batch\"],\"requestBody\":{\"content\":{\"application/octet-stream\":{\"schema\":{\"type\":\"string\",\"format\":\"binary\"}}}},\"responses\":{\"200\":{\"description\":\"successful operation\",\"content\":{\"text/plain\":{\"schema\":{\"type\":\"string\"}}}},\"401\":{\"$ref\":\"#/components/responses/UnauthorizedError\"}}}}},\"components\":{\"responses\":{\"UnauthorizedError\":{\"description\":\"Authentication information is missing or invalid\",\"headers\":{\"WWW-Authenticate\":{\"schema\":{\"type\":\"string\"}}}}},\"securitySchemes\":{\"basicAuth\":{\"type\":\"http\",\"scheme\":\"basic\"}}},\"security\":[{\"basicAuth\":[ ]}],\"tags\":[{\"name\":\"batch\",\"description\":\"\"}]}"
+        },
+        {
+          "type": "OpenAPI 2.0",
+          "value": "{\"swagger\":\"2.0\",\"info\":{\"title\":\"FileDocumentMigration\",\"version\":\"1.0.0\"},\"host\":\"{host}\",\"basePath\":\"{applicationRootUrlPath}rest/filedocumentmigration/v1\",\"schemes\":[\"{scheme}\"],\"paths\":{\"/batch\":{\"put\":{\"tags\":[\"batch\"],\"parameters\":[{\"name\":\"MigrationZip\",\"in\":\"body\",\"schema\":{\"type\":\"file\"}}],\"responses\":{\"200\":{\"description\":\"successful operation\",\"schema\":{\"type\":\"string\"}},\"401\":{\"$ref\":\"#/responses/UnauthorizedError\"}}}}},\"responses\":{\"UnauthorizedError\":{\"description\":\"Authentication information is missing or invalid\",\"headers\":{\"WWW-Authenticate\":{\"type\":\"string\"}}}},\"securityDefinitions\":{\"basicAuth\":{\"type\":\"basic\"}},\"security\":[{\"basicAuth\":[]}],\"tags\":[{\"name\":\"batch\",\"description\":\"\"}]}"
+        }
+      ],
+      "security": {
+        "types": [
+          {
+            "type": "Basic"
+          }
+        ],
+        "allowedRoles": [
+          {
+            "id": "8dd52bfa-6d7e-453b-b506-303c0a3d9567",
+            "name": "Administrator"
+          }
+        ]
+      }
+    }
+  ],
+  "consumed": []
+}

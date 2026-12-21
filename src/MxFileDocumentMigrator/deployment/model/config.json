@@ -1,0 +1,17 @@
+{
+  "Configuration": {
+    "DatabaseName": "default",
+    "DatabasePassword": "",
+    "DatabaseType": "HSQLDB",
+    "DatabaseHost": "",
+    "DatabaseUserName": "",
+    "DatabaseUseIntegratedSecurity": "False",
+    "ApplicationRootUrl": "http://localhost:8082/",
+    "ScheduledEventExecution": "None"
+  },
+  "Constants": {
+    "FeedbackModule.LocalStorageKey": "mxfeedback-form-data",
+    "FeedbackModule.ClientIdentifier": "Feedback Module 4.0.1"
+  },
+  "AdminPassword": "1"
+}
