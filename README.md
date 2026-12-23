@@ -1,2 +1,6 @@
 # MxFileDocumentMigrator
 FileDocument Migrator for Mendix App.
+# Summary
+- Mendixアプリ(特にMendixCloud)のデータ移行においてFileDocumentのサイズが巨大すぎてデータベース本体と一括での移行が困難な場合にFileDocumentのファイル部分を別途移行するためのツールです。
+- ファイルコンテントを受け取ってSystem.FileDocumentエンティティに再アタッチするためのREST機能を提供するFileDocumentMigratorモジュールとそれを呼び出すPythonスクリプトで構成されています。
+PythonスクリプトとReadMeはresources/filedocumentmigratorに入っています。
